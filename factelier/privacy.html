@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Factelier · Privacy</title>
+  <style>
+:root{color-scheme:light dark;--paper:#f8f6ef;--ink:#162c31;--faint:#536365;--line:#c6c9be;--accent:#006548;--tile:#e2f0e7;--serif:Georgia,"Iowan Old Style",serif}
+@media(prefers-color-scheme:dark){:root{--paper:#142326;--ink:#fcf6e8;--faint:#bbcdca;--line:#415553;--accent:#92e1c2;--tile:#1d3435}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+article{margin:auto;width:min(68rem,91%);padding:0 0 3rem}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between}
+header{border-bottom:4px double var(--ink);min-height:5rem;gap:1rem;flex-wrap:wrap;padding:.5rem 0}
+.brand{font:bold clamp(1.65rem,5vw,2.6rem)/1 var(--serif);letter-spacing:-.055em}
+.brand::after{content:'';display:inline-block;width:.21em;height:.21em;border-radius:50%;background:#ed583b;margin-left:.045em}
+nav{gap:.125rem}
+a{color:var(--accent);font-weight:670;text-underline-offset:.23em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav a{display:grid;place-items:center;text-decoration:none;min-width:2.75rem;min-height:2.75rem;font-size:.9rem;border-radius:50%;color:var(--ink)}
+nav a:hover{text-decoration-thickness:2px}
+nav .other{padding:.4rem 0;border-radius:0;text-decoration:underline;color:var(--accent)}
+.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(13rem,1fr);column-gap:6%;align-items:center;padding:clamp(1.6rem,4vw,3rem) 0}
+h1,h2,p{margin:0}
+h1{font:700 clamp(2.5rem,6.5vw,4.65rem)/1.05 var(--serif);letter-spacing:-.048em;text-wrap:balance}
+.hero p{font-size:clamp(1.07rem,2.1vw,1.36rem);line-height:1.44;max-width:52ch;margin-top:1rem}
+svg{display:block;width:100%;border-radius:.75rem}
+.spread{border-top:2px solid var(--ink);display:grid;grid-template-columns: minmax(15rem,1fr) minmax(0,2.32fr);gap:5%;padding-top:1.7rem;align-items:start}
+aside{display:flex;flex-direction:column;gap:1rem}
+address{background:var(--tile);border-top:3px solid var(--accent);padding:1rem 1.15rem;font-style:normal}
+address b{display:block;letter-spacing:.05em;font-size:.76rem;text-transform:uppercase;color:var(--accent);margin-bottom:.6rem}
+address a{display:block;padding:.55rem 0 .3rem}
+aside p{font-size:.95rem;line-height:1.45;color:var(--faint);max-width:50ch}
+.group{padding:1.35rem 0;border-top:1px solid var(--line);position:relative}
+.group:first-child{padding-top:0;border-top:0}
+h2,summary{display:flex;align-items:baseline;gap:.85rem;font:700 clamp(1.28rem,3vw,1.63rem)/1.2 var(--serif);letter-spacing:-.026em}
+span.num{flex:none;white-space:nowrap;font:bold .85rem/1 sans-serif;letter-spacing:.04em;font-variant-numeric:tabular-nums;color:var(--accent)}
+.group p{margin-top:.72rem;max-width:70ch}
+details.group,details.group:first-child{padding:0}
+summary{padding:1.25rem 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::marker{content:''}
+summary::after{flex:none;content:'+';font:500 1.45rem/1 sans-serif;color:var(--accent);margin-left:auto}
+summary:hover,details[open] summary{color:var(--accent)}
+details[open] summary::after{content:'−'}
+details.group p{padding-bottom:1.2rem;margin:0}
+details:first-child summary{padding-top:.4rem}
+footer{padding-top:1.25rem;border-top:4px double var(--ink);margin-top:1.4rem;gap:.5rem;flex-wrap:wrap;font-size:.98rem}
+footer a{padding:.6rem 0}
+@media(max-width:46rem){
+ .spread{display:block;padding-top:1.3rem}
+ aside{margin-bottom:1.4rem;gap:.75rem}
+ address{display:grid;grid-template-columns:auto auto;align-items:center;justify-content:space-between;column-gap:1rem;padding:.8rem 1rem}
+ address b{grid-column:1/-1;margin-bottom:.2rem}
+ address a{padding:.45rem 0}
+ .hero{grid-template-columns:minmax(0,1fr) 23%;gap:0 3%}
+ .hero p{grid-column:1/-1;margin-top:.75rem}
+ h1{font-size:clamp(1.95rem,6.35vw,3.2rem)}
+ svg{border-radius:.5rem}
+ header{gap:.25rem;min-height:4.5rem}
+ nav .other{font-size:.9rem}
+}
+@media(min-width:46.01rem){svg{grid-column:2;grid-row:1/3}h1{align-self:end}.hero p{align-self:start}}
+@media(max-width:25rem){
+ address{display:block}
+ h1{font-size:clamp(1.56rem,7.6vw,1.88rem)}
+ article{width:90%}
+ nav{gap:0}
+ .brand{font-size:1.52rem}
+}
+@media print{nav,svg,footer{display:none}.hero,.spread{display:block}.hero{padding:1rem 0}details:not([open])>p{display:block}.group{break-inside:avoid}a{color:inherit}body{font-size:11pt}}
+  </style>
+</head>
+<body>
+<main>
+<article lang="en">
+  <header>
+    <div class="brand">Factelier</div>
+    <nav aria-label="More from Factelier"><a class="other" href="index.html">Help &amp; support</a></nav>
+  </header>
+  <div class="hero">
+    <h1>Privacy</h1>
+    <svg aria-hidden="true" viewBox="0 0 330 190" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grain-en" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#15284b" opacity=".27"/></pattern></defs><rect width="330" height="190" fill="#3959bf"/><path fill="#f8bc39" d="M0 0h120L0 113zM330 103v87H226z"/><circle cx="302" cy="12" r="67" fill="#ef593b"/><circle cx="29" cy="176" r="57" fill="#4fc6ac"/><path d="M-15 150Q26 61 79 138T240 120T351 136" fill="none" stroke="#152849" stroke-width="9"/><path fill="url(#grain-en)" d="M0 0h330v190H0z"/><g transform="rotate(-11 160 95)"><path fill="#152849" d="M96 39h146v133H96z"/><path fill="#fff4d9" d="M88 29h146v133H88z"/><path fill="none" stroke="#152849" stroke-width="2.5" d="M97 38h128v115H97z"/><path d="M139 91V73a22 22 0 1 1 44 0v18" stroke="#152849" stroke-width="10" fill="none"/><rect x="123" y="80" rx="9" width="76" height="58" fill="#f6583a"/><path d="M161 105v16" stroke="#152849" stroke-width="8"/><circle cx="161" cy="105" r="8" fill="#152849"/></g><path fill="#fff4d9" d="M44 43l4 16 12 4-12 4-4 16-4-16-12-4 12-4zM271 90l3 11 9 3-9 3-3 11-3-11-9-3 9-3z"/><path fill="#ffca46" d="M258 21l4 15 11 4-11 4-4 15-4-15-11-4 11-4z"/></svg>
+    <p>You can use Factelier without an account. You decide whether to tell the server which articles you finish.</p>
+  </div>
+  <div class="spread">
+    <aside>
+      <address>
+        <b>Data controller</b>
+        <span>Namo Flury</span>
+        <a href="mailto:flurynam@gmail.com">flurynam@gmail.com</a>
+      </address>
+      <p>Updated 25 December 2026</p>
+    </aside>
+    <div>
+      <section class="group">
+        <h2><span class="num" aria-hidden="true">01</span>On your iPhone</h2>
+        <p>Factelier encrypts your learning record on your device. It includes articles you’ve read, bookmarks, saved terms, quiz answers, scores and streaks. It lets you resume reading and review questions.</p>
+        <p>The app remembers your settings and caches downloaded articles and media. Apple translates additional languages on your device. iOS may download a language pack for this.</p>
+      </section>
+      <section class="group">
+        <h2><span class="num" aria-hidden="true">02</span>How we check access</h2>
+        <p>For online requests, our server uses Apple App Attest to check that the request comes from a genuine installation. It receives a key identifier and signed proof. The private key stays on the iPhone.</p>
+        <p>The server keeps a derived installation ID, public key and counter for future checks, with no fixed expiry. They let us recognise requests from the same installation. A session is valid for up to 15 minutes. Short-lived request counters limit abuse.</p>
+      </section>
+      <section class="group">
+        <h2><span class="num" aria-hidden="true">03</span>Your daily selection</h2>
+        <p>When you confirm your Free Edition selection, the app sends the date and your three sections. The server saves them with the corresponding article IDs for this installation. This keeps your selection fixed for the day. To verify delayed reading updates, the server uses one calendar month of selections. It removes older entries at the next check.</p>
+      </section>
+      <section class="group">
+        <h2><span class="num" aria-hidden="true">04</span>Reading updates are optional</h2>
+        <p>Only with your permission does Factelier send the ID of an online article when you finish it. If you’re offline, the app may queue the update and send it later. The server links the ID to your installation and records the issue date for Free Edition articles or the first confirmation date for Premium. Your quiz answers stay on your device.</p>
+        <p>The Free Edition can then download the article again for up to one calendar month from the issue date. Reading it again does not extend that period. The server clears expired entries the next time it checks your reading history. They may remain stored longer if the installation is inactive.</p>
+        <p>Turn off “Reading updates” in Settings at any time to stop new updates and clear the queue. Requests already sent may still arrive. You can delete earlier records separately.</p>
+      </section>
+      <section class="group">
+        <h2><span class="num" aria-hidden="true">05</span>Premium and designs</h2>
+        <p>Apple handles purchases through the App Store. For Premium, our server checks Apple’s signed purchase and app records and a StoreKit device verification ID. It uses the original transaction ID to check the subscription status with Apple.</p>
+        <p>The server does not keep the proofs or device verification ID permanently. A pseudonymous user ID links purchases and renewals of the same subscription. The server uses it and the expiry time to grant access and limit archive requests for up to an hour. StoreKit checks individual design purchases on your device. We do not receive your card details.</p>
+      </section>
+      <section class="group">
+        <h2><span class="num" aria-hidden="true">06</span>Hosting and external sites</h2>
+        <p>Factelier uses Microsoft Azure in Sweden for the article service. Delivery involves technical connection data such as your IP address, request time and content requested. We use these data to operate and protect the service. We do not sell data or use advertising trackers.</p>
+        <p>When you visit our help or privacy pages on GitHub Pages, GitHub logs your IP address for security. Processing may take place in the US. GitHub cites the Swiss-U.S. Data Privacy Framework for transfers from Switzerland.</p>
+        <p>When you open a source link, your browser visits the external site. Its own privacy policy applies.</p>
+      </section>
+      <section class="group">
+        <h2><span class="num" aria-hidden="true">07</span>What can I delete?</h2>
+        <p>In Settings, open Privacy and choose “Delete learning data” to clear your local progress as well as this installation’s reading records and past daily selections on the server. Today’s selection, the installation key and verification records remain, along with a timestamp that protects against late updates.</p>
+        <p>Deleting progress leaves your subscription, design purchases and external backups unchanged. Removing the app alone does not send the server a deletion request.</p>
+      </section>
+      <section class="group">
+        <h2><span class="num" aria-hidden="true">08</span>Contact and your rights</h2>
+        <p>Contact us to ask for access, correction or deletion, or to object to processing. We may need to check that the data belong to your installation. You can also contact your local data protection authority.</p>
+        <p>We receive requests through Google’s Gmail and use your email address and message to handle your request. Please don’t send passwords or complete purchase receipts.</p>
+      </section>
+    </div>
+  </div>
+  <footer><strong>Factelier</strong><a class="other" href="index.html">Help &amp; support</a></footer>
+</article>
+</main>
+</body>
+</html>
